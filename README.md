@@ -5,7 +5,12 @@ production — schema, API, interface, infra, deploys — and I build tooling fo
 AI agents.
 
 Most of my work is private — enterprise products across fintech, HR and
-logistics, built end to end and running in production. What's public:
+logistics, built end to end and running in production. Everything I can show
+publicly lives in one place:
+
+### → [jonasmeza.dev](https://jonasmeza.dev)
+
+My home base — projects, experiments and writing, together. Start here.
 
 ### [Ghostly](https://www.ghostly.site/)
 
@@ -15,12 +20,19 @@ and an MCP server — so an agent in your editor can generate and run tests
 through the protocol.
 
 `npm i @ghostly-io/cli`
+
+### [Jonas Lab](https://lab.jonasmeza.dev)
+
+An independent laboratory for creative code — real, interactive WebGPU
+experiments you can break apart and watch rebuild. First up: Entropy, a live
+GPU particle simulation.
+
 ---
 
 `TypeScript` `Node` `NestJS` `React` `Go` `Docker` `Kubernetes` `Playwright`
 
-`MCP` `AI Agents` `LLM Integration` `Agentic Testing` `Persistent Memory`
+`WebGPU` `MCP` `AI Agents` `LLM Integration` `Agentic Testing` `Persistent Memory`
 
 Currently into agent infrastructure, MCP, and persistent memory for agents.
 
-[LinkedIn](https://www.linkedin.com/in/christian-meza1/) · [ghostly.site](https://www.ghostly.site/) · [npm](https://www.npmjs.com/package/@ghostly-io/cli) · mezajonas747@gmail.com
+[jonasmeza.dev](https://jonasmeza.dev) · [LinkedIn](https://www.linkedin.com/in/christian-meza1/) · [ghostly.site](https://www.ghostly.site/) · [npm](https://www.npmjs.com/package/@ghostly-io/cli) · mezajonas747@gmail.com
